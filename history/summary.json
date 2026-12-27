@@ -4,17 +4,17 @@
     "url": "https://relatoria.consejodeestado.gov.co:8080/",
     "icon": "https://icons.duckduckgo.com/ip3/relatoria.consejodeestado.gov.co.ico",
     "slug": "samai",
-    "status": "up",
+    "status": "down",
     "uptime": "98.05%",
-    "uptimeDay": "86.89%",
-    "uptimeWeek": "83.31%",
-    "uptimeMonth": "88.45%",
+    "uptimeDay": "98.31%",
+    "uptimeWeek": "83.07%",
+    "uptimeMonth": "88.39%",
     "uptimeYear": "92.09%",
-    "time": 989,
-    "timeDay": 1125,
-    "timeWeek": 958,
+    "time": 990,
+    "timeDay": 1259,
+    "timeWeek": 984,
     "timeMonth": 1086,
-    "timeYear": 1024,
+    "timeYear": 1025,
     "dailyMinutesDown": {
       "2026-01-16": 17,
       "2026-01-23": 47,
@@ -83,7 +83,8 @@
       "2026-12-21": 212,
       "2026-12-23": 500,
       "2026-12-24": 116,
-      "2026-12-25": 388
+      "2026-12-25": 388,
+      "2026-12-27": 24
     }
   },
   {
@@ -99,9 +100,9 @@
     "uptimeYear": "98.22%",
     "time": 408,
     "timeDay": 657,
-    "timeWeek": 451,
+    "timeWeek": 479,
     "timeMonth": 550,
-    "timeYear": 462,
+    "timeYear": 463,
     "dailyMinutesDown": {
       "2026-03-28": 33,
       "2026-04-18": 34,
@@ -124,7 +125,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/iedoc.consejodeestado.gov.co.ico",
     "slug": "indice-electronico",
     "status": "down",
-    "uptime": "55.17%",
+    "uptime": "55.14%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -133,9 +134,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 576,
+    "timeYear": 577,
     "dailyMinutesDown": {
-      "2026-12-26": 291,
+      "2026-12-27": 146,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -498,8 +500,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   },
   {
@@ -508,7 +509,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/190.217.24.78.ico",
     "slug": "vocabulario-controlado",
     "status": "down",
-    "uptime": "56.68%",
+    "uptime": "56.65%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -519,7 +520,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-26": 291,
+      "2026-12-27": 146,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -882,8 +884,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   },
   {
@@ -892,16 +893,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/190.217.24.55.ico",
     "slug": "buscador-tradicional-consejo",
     "status": "down",
-    "uptime": "87.15%",
+    "uptime": "87.10%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "44.56%",
+    "uptimeYear": "44.32%",
     "time": 855,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 837,
+    "timeYear": 838,
     "dailyMinutesDown": {
       "2026-01-01": 36,
       "2026-01-05": 35,
@@ -933,7 +934,8 @@
       "2026-06-06": 61,
       "2026-06-09": 573,
       "2026-06-10": 725,
-      "2026-12-26": 291,
+      "2026-12-27": 146,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -1140,7 +1142,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/relatoria.consejodeestado.gov.co.ico",
     "slug": "jca-consejo",
     "status": "down",
-    "uptime": "42.27%",
+    "uptime": "42.24%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1151,7 +1153,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-26": 291,
+      "2026-12-27": 146,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -1514,8 +1517,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   },
   {
@@ -1524,14 +1526,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ventanilla-azure",
     "status": "up",
-    "uptime": "75.64%",
+    "uptime": "75.66%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.22%",
     "time": 601,
     "timeDay": 699,
-    "timeWeek": 536,
+    "timeWeek": 553,
     "timeMonth": 601,
     "timeYear": 603,
     "dailyMinutesDown": {
@@ -1563,7 +1565,7 @@
     "uptimeYear": "98.22%",
     "time": 466,
     "timeDay": 724,
-    "timeWeek": 505,
+    "timeWeek": 517,
     "timeMonth": 602,
     "timeYear": 508,
     "dailyMinutesDown": {
@@ -1588,14 +1590,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "samai-jca-azure-2",
     "status": "up",
-    "uptime": "98.67%",
+    "uptime": "98.68%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.17%",
     "time": 547,
     "timeDay": 931,
-    "timeWeek": 629,
+    "timeWeek": 635,
     "timeMonth": 562,
     "timeYear": 557,
     "dailyMinutesDown": {
@@ -1621,7 +1623,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/iedoc.consejodeestado.gov.co.ico",
     "slug": "indice-micro",
     "status": "down",
-    "uptime": "49.44%",
+    "uptime": "49.41%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1630,9 +1632,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 542,
+    "timeYear": 543,
     "dailyMinutesDown": {
-      "2026-12-26": 292,
+      "2026-12-27": 147,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -1995,8 +1998,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   }
 ]
