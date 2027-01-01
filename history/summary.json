@@ -4,15 +4,15 @@
     "url": "https://relatoria.consejodeestado.gov.co:8080/",
     "icon": "https://icons.duckduckgo.com/ip3/relatoria.consejodeestado.gov.co.ico",
     "slug": "samai",
-    "status": "down",
+    "status": "up",
     "uptime": "98.02%",
-    "uptimeDay": "98.31%",
-    "uptimeWeek": "86.60%",
-    "uptimeMonth": "86.22%",
+    "uptimeDay": "97.30%",
+    "uptimeWeek": "86.80%",
+    "uptimeMonth": "86.19%",
     "uptimeYear": "91.88%",
     "time": 978,
-    "timeDay": 0,
-    "timeWeek": 1000,
+    "timeDay": 1044,
+    "timeWeek": 1004,
     "timeMonth": 1061,
     "timeYear": 1025,
     "dailyMinutesDown": {
@@ -87,7 +87,7 @@
       "2026-12-27": 287,
       "2026-12-29": 683,
       "2026-12-30": 107,
-      "2027-01-01": 24
+      "2027-01-01": 39
     }
   },
   {
@@ -139,7 +139,7 @@
     "timeMonth": 0,
     "timeYear": 578,
     "dailyMinutesDown": {
-      "2027-01-01": 231,
+      "2027-01-01": 265,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -523,7 +523,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 231,
+      "2027-01-01": 265,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -900,7 +900,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "42.93%",
+    "uptimeYear": "42.92%",
     "time": 856,
     "timeDay": 0,
     "timeWeek": 0,
@@ -936,7 +936,7 @@
       "2026-06-06": 61,
       "2026-06-09": 573,
       "2026-06-10": 725,
-      "2027-01-01": 231,
+      "2027-01-01": 265,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -1160,7 +1160,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 231,
+      "2027-01-01": 265,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -1641,7 +1641,7 @@
     "timeMonth": 0,
     "timeYear": 547,
     "dailyMinutesDown": {
-      "2027-01-01": 231,
+      "2027-01-01": 265,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
